@@ -1,4 +1,4 @@
-## Hi there 
+
 # Hi, I'm Daniel 
 
 Hardware engineer focused on digital design and verification, embedded systems, and the silicon-to-system stack behind robotics and AI acceleration.
