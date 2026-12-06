@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi there 
+# Hi, I'm [Daniel] 👋
 
-<!--
-**Daniel-Olat/Daniel-Olat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hardware engineer focused on digital design and verification, embedded systems, and the silicon-to-system stack behind robotics and AI acceleration.
 
-Here are some ideas to get you started:
+## Interests
+- Chip design and verification
+- Hardware and embedded systems
+- Robotics
+- AI and machine learning research
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Learning by building, one project at a time.
+
+## Connect
+- 📧 [your-email@gmail.com](mailto:danielolatunji2907@gmail.com@gmail.com)
+
+
