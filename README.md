@@ -1,5 +1,5 @@
 ## Hi there 
-# Hi, I'm [Daniel] 👋
+# Hi, I'm Daniel 
 
 Hardware engineer focused on digital design and verification, embedded systems, and the silicon-to-system stack behind robotics and AI acceleration.
 
@@ -12,6 +12,6 @@ Hardware engineer focused on digital design and verification, embedded systems, 
 Learning by building, one project at a time.
 
 ## Connect
-- 📧 [your-email@gmail.com](mailto:danielolatunji2907@gmail.com@gmail.com)
+- 📧 [danielolatunji2907@gmail.com](mailto:danielolatunji2907@gmail.com@gmail.com)
 
 
