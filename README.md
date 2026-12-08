@@ -1,17 +1,14 @@
-
 # Hi, I'm Daniel 
 
-Hardware engineer focused on digital design and verification, embedded systems, and the silicon-to-system stack behind robotics and AI acceleration.
+AI/ML engineer researching and building innovative AI solutions, and learning the infrastructure behind modern AI systems.
 
 ## Interests
-- Chip design and verification
-- Hardware and embedded systems
-- Robotics
-- AI and machine learning research
+- Artificial intelligence
+- Machine learning
+- AI infrastructure
+- Large language models
 
 Learning by building, one project at a time.
 
 ## Connect
-- 📧 [danielolatunji2907@gmail.com](mailto:danielolatunji2907@gmail.com@gmail.com)
-
-
+- 📧 [danielolatunji2907@gmail.com](mailto:danielolatunji2907@gmail.com)
